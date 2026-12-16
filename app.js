@@ -58,3 +58,12 @@ if(contactForm)contactForm.addEventListener("submit",event=>{
  $("#form-status").textContent="Abriendo un borrador para que puedas revisarlo y enviarlo.";
  window.location.href="mailto:pablo.perezpetit@gmail.com?subject="+subject+"&body="+body;
 });
+
+/* Reveal portfolio elements as they enter view. */
+(()=>{
+ const targets=document.querySelectorAll(".intro-title,.hero-art,.story-copy,.assembly,.section-head,.work-card,.work-note,.about-top,.about-content h2,.about-content>div,.about-bottom,.contact>.eyebrow,.contact>h2,.contact-lead,.contact-form,.whatsapp-cta");
+ if(!("IntersectionObserver" in window)){targets.forEach(el=>el.classList.add("is-visible"));return}
+ targets.forEach((el,index)=>{el.classList.add("scroll-reveal");if(el.classList.contains("work-card"))el.style.setProperty("--reveal-delay",(index%3)*110+"ms")});
+ const observer=new IntersectionObserver((entries,io)=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add("is-visible");io.unobserve(entry.target)}}),{threshold:.12,rootMargin:"0px 0px -7% 0px"});
+ targets.forEach(el=>observer.observe(el));
+})();
