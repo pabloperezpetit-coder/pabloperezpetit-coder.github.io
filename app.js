@@ -2,7 +2,10 @@
 const projects={
  "airmax-v1":{title:"Air Max — Animación",video:"videos/Airmax v1.mp4",desc:"Estudio de animación de producto realizado siguiendo un tutorial guiado. Práctica de aprendizaje, no campaña oficial ni encargo de la marca."},
  "mojito":{title:"Hardrockexpert — Mojito",video:"videos/Mojito v3.mp4",desc:"Pieza audiovisual y contenido publicitario para Hardrockexpert Cocktails."},
- "vans":{title:"Vans — Comercial",video:"videos/Vans terminado.mp4",desc:"Estudio guiado de edición y montaje audiovisual con estética comercial."}
+ "vans":{title:"Vans — Comercial",video:"videos/Vans terminado.mp4",desc:"Estudio guiado de edición y montaje audiovisual con estética comercial."},
+ "compromiso":{title:"MasHumanos — Compromiso",video:"videos/Compromiso comp.mp4",desc:"Edición y diseño visual para comunicación interna de MasHumanos."},
+ "reel":{title:"Amazon — Motion",video:"videos/amazon-video.mp4",desc:"Estudio guiado de motion graphics en After Effects."},
+ "einstein":{title:"Einstein — Documental",video:"videos/Documental Einstein final.mp4",desc:"Estudio de edición y narrativa documental sobre Albert Einstein."}
 };
 const $=s=>document.querySelector(s);
 const pageProgress=$("#page-progress"), story=$("#story"), assembly=$("#assembly");
