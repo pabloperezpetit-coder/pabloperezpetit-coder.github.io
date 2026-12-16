@@ -278,3 +278,11 @@ footer .back-to-top{position:fixed;right:28px;bottom:26px}
  .about-content>div{grid-column:1;grid-row:2}
  .about-portrait{grid-column:2;grid-row:1 / span 2}
 }
+
+/* Consistent left alignment for all editorial and supporting copy. */
+.intro,.story,.work,.about,.contact,footer,.footer-note,.contact-bottom,.social-links{text-align:left}
+.intro-aside,.intro-aside p,.section-head,.section-head h2,.section-head>p,.work-note,
+.story-copy,.story-copy h1,.story-copy>p,.about-content,.about-content h2,
+.about-content>div,.about-content p,.contact,.contact h2,.contact-lead,
+.contact-form,.contact-form label,.form-submit,.footer-note{ text-align:left }
+.card-foot,.card-foot>span,.card-foot b,.card-foot small,.contact-bottom>*{text-align:left}
