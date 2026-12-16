@@ -146,3 +146,12 @@ body:before{position:fixed;inset:0;z-index:15;pointer-events:none;content:"";opa
 }
 @media(max-width:370px){.header>nav{gap:8px}.nav-contact{padding:8px}.header>nav a{font-size:9px}}
 @media(prefers-reduced-motion:reduce){.scroll-reveal,.scroll-reveal.is-visible{opacity:1;transform:none;filter:none;transition:none}}
+
+/* Contact logo button */
+.whatsapp-cta{display:inline-flex;align-items:center;gap:12px;margin-top:20px;padding:13px 18px;border:1px solid #ffffff75;border-radius:999px;background:#ffffff12;color:#fff;font-size:14px;transition:background .3s,border-color .3s,transform .3s,box-shadow .3s}
+.whatsapp-cta svg{width:23px;height:23px;fill:currentColor}
+.whatsapp-cta b{font-size:17px;font-weight:400;transition:transform .25s}
+.whatsapp-cta:hover{background:#25d366;border-color:#25d366;color:#07110a;transform:translateY(-3px);box-shadow:0 12px 32px #25d36640}
+.whatsapp-cta:hover b{transform:translate(3px,-3px)}
+footer .wordmark{display:inline-flex;align-items:center;min-width:48px;min-height:40px}
+footer .wordmark:focus-visible{outline:2px solid var(--orange);outline-offset:3px}
