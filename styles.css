@@ -305,3 +305,9 @@ body,button,input,textarea,select,h1,h2,h3,h4,.wordmark,.small-label,.eyebrow,.t
  .eyebrow,.small-label,.tiny-label,.intro-meta,.story-count,.assembly-layer small,.about-bottom,
  .contact-bottom,.social-links b,.footer-note,.footer-contact,.card-foot small{font-size:12px}
 }
+
+/* Stack work-section supporting copy beneath the heading on the left edge. */
+#work .section-head{display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-start;gap:18px}
+#work .section-head>div{width:100%;text-align:left}
+#work .section-head>p{width:min(100%,560px);max-width:560px;margin:0;padding-left:20px;text-align:left}
+#work .work-note{width:min(100%,850px);max-width:850px;margin:34px 0 0;padding-left:20px;text-align:left}
