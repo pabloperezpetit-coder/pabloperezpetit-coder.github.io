@@ -79,3 +79,5 @@ footer>a:last-child:hover{color:#ef60d7}
  html{scroll-behavior:auto}
  *,*::before,*::after{transition-duration:.01ms!important;scroll-behavior:auto!important}
 }
+
+:root{--paper:#090a0e;--ink:#f5f0e8;--muted:#aaa6b2;--orange:#d653ef;--sans:'Manrope',sans-serif;--serif:'Archivo Black',sans-serif}
