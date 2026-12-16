@@ -668,3 +668,5 @@ document.addEventListener('pointerout', event => {
     surface.style.removeProperty(property);
   }
 });
+
+(()=>{const s=document.querySelector("#proceso"),stage=document.querySelector("#story-stage");if(!s||!stage)return;const fill=document.querySelector("#story-progress-fill"),step=document.querySelector("#story-step"),frame=document.querySelector("#story-frame"),labels=["01 — La imagen","02 — El movimiento","03 — Todo encuentra su lugar","04 — La pieza completa"];let busy=false;function update(){const r=s.getBoundingClientRect(),p=matchMedia("(prefers-reduced-motion: reduce)").matches?1:Math.max(0,Math.min(1,-r.top/Math.max(1,s.offsetHeight-innerHeight)));stage.style.setProperty("--story-progress",p);if(fill)fill.style.width=(p*100)+"%";const i=Math.min(3,Math.floor(p*4));if(step)step.textContent=labels[i];if(frame)frame.textContent=String(i+1).padStart(2,"0");busy=false}addEventListener("scroll",()=>{if(!busy){busy=true;requestAnimationFrame(update)}},{passive:true});addEventListener("resize",update);update})();
