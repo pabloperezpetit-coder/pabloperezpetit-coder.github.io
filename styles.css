@@ -81,3 +81,31 @@ footer>a:last-child:hover{color:#ef60d7}
 }
 
 :root{--paper:#090a0e;--ink:#f5f0e8;--muted:#aaa6b2;--orange:#d653ef;--sans:'Manrope',sans-serif;--serif:'Archivo Black',sans-serif}
+
+/* Three-act portfolio polish: clearer supporting copy, layered texture, warm light type. */
+.intro-aside{max-width:290px}.intro-aside p{font-size:clamp(15px,1.15vw,18px);line-height:1.72;color:#d3ced9}.intro-aside .tiny-label{font-size:10px;letter-spacing:.16em}
+.art-top span:first-child{letter-spacing:.15em}
+.story-copy{max-width:510px}.story-copy>p{max-width:390px;font-size:clamp(15px,1.2vw,18px);line-height:1.8;color:#d4ceda}.story-count{min-height:38px;margin-top:40px}.story-count span:first-child{font:500 13px var(--mono);letter-spacing:.15em;text-transform:uppercase;color:#e89bfa}
+.section-head>p{max-width:310px;font-size:15px;line-height:1.8;color:#d1cbd8}
+.work-note{font-size:12px;line-height:1.85}
+.about-content>div{max-width:490px}.about-content p{font-size:15px;line-height:1.9}
+.contact-lead{max-width:500px;margin:-10px 0 30px;font-size:clamp(15px,1.5vw,19px);line-height:1.7;color:#fff}
+.contact-form{display:grid;grid-template-columns:1fr 1fr;gap:16px 20px;width:min(100%,760px);padding:25px;border:1px solid #ffffff75;border-radius:18px;background:#090a0e18;backdrop-filter:blur(12px)}
+.contact-form label{display:grid;gap:8px;font:10px var(--mono);letter-spacing:.08em}
+.contact-form .message-field,.form-submit{grid-column:1/-1}
+.contact-form input,.contact-form textarea{width:100%;border:1px solid #ffffff60;border-radius:10px;background:#090a0e27;padding:14px 15px;color:#fff;font:14px var(--sans);letter-spacing:0;outline:none;transition:border-color .25s,background .25s,box-shadow .25s}
+.contact-form input::placeholder,.contact-form textarea::placeholder{color:#ffffff9b}
+.contact-form input:focus,.contact-form textarea:focus{border-color:#fff;box-shadow:0 0 0 3px #ffffff22;background:#090a0e44}
+.contact-form textarea{resize:vertical;min-height:110px}
+.form-submit{display:flex;align-items:center;flex-wrap:wrap;gap:16px}
+.form-submit #form-status{font-size:10px;color:#fffD}
+.contact-cta{cursor:pointer;border:1px solid #fff;background:#fff;color:#21152e;font:10px var(--mono);letter-spacing:.09em}
+.contact-cta span{color:#8b31ad}.contact-cta:hover{background:#17121b;color:#fff;border-color:#17121b;box-shadow:0 12px 40px #230c3a45}
+.whatsapp-cta{display:inline-flex;gap:20px;align-items:center;margin-top:18px;padding:10px 0;border-bottom:1px solid #ffffff85;font-size:12px}
+.whatsapp-cta span{color:#fce7ff;transition:transform .25s}.whatsapp-cta:hover span{transform:translate(3px,-3px)}
+/* Fine grain gives the dark surfaces more depth without competing with the work. */
+body:before{position:fixed;inset:0;z-index:15;pointer-events:none;content:"";opacity:.13;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.82' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.22'/%3E%3C/svg%3E");mix-blend-mode:soft-light}
+.hero-art:after{position:absolute;inset:0;z-index:5;pointer-events:none;content:"";background:radial-gradient(ellipse at 50% 50%,transparent 45%,#05050866 100%)}
+.contact{position:relative;isolation:isolate}.contact:before{position:absolute;z-index:-1;inset:0;content:"";background:radial-gradient(ellipse at 85% 20%,#ffd6ff5a,transparent 44%),linear-gradient(115deg,#7655f7,#bd4de4 55%,#ef60d7)}
+@media(max-width:760px){.contact-form{grid-template-columns:1fr;padding:17px}.contact-form .message-field,.form-submit{grid-column:auto}.intro-aside{max-width:360px}.intro-aside p{font-size:14px}.section-head>p{font-size:13px}.about-content p{font-size:13px}.form-submit #form-status{line-height:1.6}}
+@media(prefers-reduced-motion:reduce){.contact-form input,.contact-form textarea,.whatsapp-cta span{transition:none}}
