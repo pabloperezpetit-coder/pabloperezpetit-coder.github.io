@@ -8,18 +8,25 @@ const $=s=>document.querySelector(s);
 const pageProgress=$("#page-progress"), story=$("#story"), assembly=$("#assembly");
 const storyNumber=$("#story-number"), storyCaption=$("#story-caption"), assemblyFill=$("#assembly-fill");
 const stages=["IMAGEN","RITMO","COMPOSICIÓN","MOVIMIENTO"];
-let pending=false;
+let pending=false,targetStory=0,currentStory=0,storyTick=0;
+function animateStory(){
+ currentStory+=(targetStory-currentStory)*.11;
+ if(Math.abs(targetStory-currentStory)<.001)currentStory=targetStory;
+ const p=currentStory;
+ if(assembly)assembly.style.setProperty("--p",p.toFixed(4));
+ if(assemblyFill)assemblyFill.style.width=(p*100).toFixed(1)+"%";
+ const index=Math.min(stages.length-1,Math.floor(p*stages.length));
+ if(storyNumber)storyNumber.textContent=String(index+1).padStart(2,"0");
+ if(storyCaption)storyCaption.textContent=stages[index];
+ if(Math.abs(targetStory-currentStory)>.001)storyTick=requestAnimationFrame(animateStory);else storyTick=0;
+}
 function updateScroll(){
  const max=document.documentElement.scrollHeight-innerHeight;
  if(pageProgress)pageProgress.style.width=(max>0?scrollY/max*100:0)+"%";
  if(story&&assembly){
   const r=story.getBoundingClientRect(),distance=Math.max(1,story.offsetHeight-innerHeight);
-  const p=Math.max(0,Math.min(1,-r.top/distance));
-  assembly.style.setProperty("--p",p.toFixed(4));
-  if(assemblyFill)assemblyFill.style.width=(p*100)+"%";
-  const index=Math.min(stages.length-1,Math.floor(p*stages.length));
-  if(storyNumber)storyNumber.textContent=String(index+1).padStart(2,"0");
-  if(storyCaption)storyCaption.textContent=stages[index];
+  targetStory=Math.max(0,Math.min(1,-r.top/distance));
+  if(!storyTick)storyTick=requestAnimationFrame(animateStory);
  }
  pending=false;
 }
