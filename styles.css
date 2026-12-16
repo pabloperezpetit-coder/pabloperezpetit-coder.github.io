@@ -286,3 +286,22 @@ footer .back-to-top{position:fixed;right:28px;bottom:26px}
 .about-content>div,.about-content p,.contact,.contact h2,.contact-lead,
 .contact-form,.contact-form label,.form-submit,.footer-note{ text-align:left }
 .card-foot,.card-foot>span,.card-foot b,.card-foot small,.contact-bottom>*{text-align:left}
+
+/* One readable sans-serif voice across the portfolio. */
+:root{--sans:'Manrope',sans-serif;--serif:'Manrope',sans-serif;--mono:'Manrope',sans-serif}
+body,button,input,textarea,select,h1,h2,h3,h4,.wordmark,.small-label,.eyebrow,.tiny-label,
+.intro-meta,.art-top,.art-bottom,.story-count,.assembly-layer small,.assembly-note,.assembly-index,
+.assembly-meter,.about-mark,.about-bottom,.contact-bottom,.social-links b,.footer-note,.footer-contact,
+.card-foot small,.dialog-caption,.dialog-caption span{font-family:'Manrope',sans-serif!important}
+.eyebrow,.small-label,.tiny-label,.intro-meta,.art-top,.art-bottom,.story-count,
+.assembly-layer small,.assembly-note,.assembly-index,.assembly-meter,.about-mark,.about-bottom,
+.contact-bottom,.social-links b,.footer-note,.footer-contact,.card-foot small,.dialog-caption{
+ font-size:13px;line-height:1.65;font-weight:500;letter-spacing:0;text-transform:none
+}
+.section-head h2,.about-content h2,.contact h2,.story-copy h1,.intro-title>p{font-family:'Manrope',sans-serif!important}
+.card-foot small{font-size:12px}
+.dialog-caption span:last-child{font-size:12px}
+@media(max-width:760px){
+ .eyebrow,.small-label,.tiny-label,.intro-meta,.story-count,.assembly-layer small,.about-bottom,
+ .contact-bottom,.social-links b,.footer-note,.footer-contact,.card-foot small{font-size:12px}
+}
