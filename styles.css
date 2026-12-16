@@ -250,3 +250,13 @@ footer .back-to-top{position:fixed;right:28px;bottom:26px}
  .about-portrait img{aspect-ratio:.88}
  .footer-note span:nth-child(2){display:none}
 }
+
+/* Give supporting copy clear hierarchy and a purposeful place in each section. */
+.intro-aside{width:min(100%,390px);max-width:390px;padding:4px 0 8px 22px;border-left:2px solid transparent;border-image:linear-gradient(180deg,#7758ff,#ef60d7) 1}
+.intro-aside p{font-size:clamp(16px,1.35vw,19px);font-weight:600;line-height:1.72;letter-spacing:-.015em;color:#f0eaf5}
+.section-head>p{width:min(100%,390px);max-width:390px;padding:5px 0 8px 22px;border-left:2px solid transparent;border-image:linear-gradient(180deg,#7758ff,#ef60d7) 1;font-size:clamp(15px,1.2vw,18px);font-weight:600;line-height:1.75;letter-spacing:-.01em;color:#f0eaf5}
+.work-note{max-width:850px;margin:42px 0 0 auto;padding:16px 20px;border:1px solid #ffffff20;border-left:2px solid #bd4de4;border-radius:0 12px 12px 0;background:linear-gradient(100deg,#7858ff15,#ef60d708);font-size:12px;line-height:1.8;color:#d9d2e0}
+.about-portrait{overflow:hidden}
+.about-portrait figcaption{display:none}
+.about-content>div .text-link{display:none}
+@media(max-width:760px){.intro-aside{padding-left:15px}.section-head>p{padding-left:15px}.work-note{padding:13px 15px;margin-top:26px;font-size:11px}}
