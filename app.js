@@ -47,3 +47,14 @@ function closeDialog(){player.pause();player.removeAttribute("src");player.load(
 $(".dialog-close").addEventListener("click",closeDialog);
 dialog.addEventListener("click",e=>{if(e.target===dialog)closeDialog()});
 dialog.addEventListener("close",()=>{player.pause();player.removeAttribute("src");player.load()});
+
+const contactForm=$("#contact-form");
+if(contactForm)contactForm.addEventListener("submit",event=>{
+ event.preventDefault();
+ if(!contactForm.reportValidity())return;
+ const data=new FormData(contactForm);
+ const subject=encodeURIComponent("Hablemos de un proyecto — "+data.get("nombre"));
+ const body=encodeURIComponent("Nombre: "+data.get("nombre")+"\nEmail: "+data.get("email")+"\n\nProyecto:\n"+data.get("mensaje"));
+ $("#form-status").textContent="Abriendo un borrador para que puedas revisarlo y enviarlo.";
+ window.location.href="mailto:pablo.perezpetit@gmail.com?subject="+subject+"&body="+body;
+});
