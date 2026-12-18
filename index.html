@@ -3,35 +3,70 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#f5f1e9">
-<title>Pablo Perez Petit — Diseño en movimiento</title>
-<meta name="description" content="Portfolio de Pablo Perez Petit, diseñador multimedia y motion designer en Buenos Aires.">
-<meta property="og:title" content="Pablo Perez Petit — Diseño en movimiento"><meta property="og:description" content="Motion, edición y diseño audiovisual. Buenos Aires, Argentina."><meta property="og:type" content="website"><meta property="og:url" content="https://pabloperezpetit-coder.github.io/">
+<title>Pablo Perez Petit — Front-End Developer Jr. y Diseñador Multimedia</title>
+<meta name="description" content="Portfolio de Pablo Perez Petit, desarrollador Front-End Jr. y diseñador multimedia en Buenos Aires. Desarrollo web, UX/UI y motion graphics.">
+<meta property="og:title" content="Pablo Perez Petit — Front-End Developer Jr. y Diseñador Multimedia"><meta property="og:description" content="Desarrollo frontend, interfaces interactivas, motion graphics y diseño multimedia. Buenos Aires, Argentina."><meta property="og:type" content="website"><meta property="og:url" content="https://pabloperezpetit-coder.github.io/">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css?v=20261216-introleft"><script src="app.js?v=20261216-contact4" defer></script>
+<style>
+.development{padding:96px 5vw;background:radial-gradient(ellipse at 85% 0%,#31143d44,transparent 58%),#090a0e;border-top:1px solid #ffffff15}
+.dev-heading{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;margin-bottom:38px}
+.dev-heading h2{font-size:clamp(44px,7vw,94px);line-height:1.03;letter-spacing:-.07em;margin:0 0 14px;font-weight:800}
+.dev-heading h2 em{font-style:normal;color:#e89bfa}
+.dev-heading p{color:#ded8e4;font-size:16px;line-height:1.65;max-width:590px;margin:0}
+.dev-github{padding:12px 18px;border:1px solid #ffffff55;border-radius:99px;font-size:13px;white-space:nowrap}
+.dev-github span,.dev-card>a span{color:#e89bfa}
+.dev-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.dev-card{display:flex;flex-direction:column;padding:24px;border:1px solid #ffffff24;border-radius:18px;background:linear-gradient(145deg,#211e2a,#15131d 78%);min-width:0;transition:border-color .2s}
+.dev-card:hover{border-color:#d879ee80}
+.dev-card header{display:grid;gap:5px;background:none;position:static}
+.dev-card h3{font-size:23px;margin:0;line-height:1.2;letter-spacing:-.035em}
+.dev-card header>span{font-size:12px;color:#c4b9cb}
+.dev-card p{line-height:1.7;font-size:14px;color:#e5dfe9;margin:18px 0}
+.dev-stack{list-style:none;display:flex;flex-wrap:wrap;gap:6px;padding:0;margin:0 0 24px}
+.dev-stack li{font-size:11px;color:#e3c4ef;border:1px solid #ffffff24;border-radius:99px;padding:5px 9px}
+.dev-card>a{margin-top:auto;padding-top:14px;border-top:1px solid #ffffff25;display:flex;justify-content:space-between;gap:12px;font-size:14px;font-weight:700}
+.dev-card>a:hover,.dev-github:hover{color:#e89bfa}
+.dev-experience{display:grid;grid-template-columns:minmax(180px,1fr) 2fr;gap:25px;border-top:1px solid #ffffff25;margin-top:34px;padding-top:26px}
+.dev-experience h3{font-size:17px;margin:0}
+.dev-experience p{font-size:14px;line-height:1.7;color:#ded8e4;margin:8px 0 0}
+@media(max-width:900px){.dev-grid{grid-template-columns:1fr 1fr}.dev-card:last-child{grid-column:1/-1}}
+@media(max-width:600px){.development{padding:65px 6vw}.dev-heading{align-items:flex-start;flex-direction:column;gap:16px}.dev-grid{grid-template-columns:1fr}.dev-card:last-child{grid-column:auto}.dev-card{padding:20px}.dev-experience{grid-template-columns:1fr;gap:10px}.header>nav{gap:10px}.header>nav a{font-size:10px}.nav-contact span{display:none}}
+@media(max-width:360px){.header>nav{gap:7px}.header>nav a{font-size:9px}.nav-contact{padding:7px 9px}}
+</style>
 </head>
 <body>
 <div class="progress" aria-hidden="true"><span id="page-progress"></span></div>
-<header class="header"><a class="wordmark" href="#top" aria-label="Pablo Perez Petit, inicio">P<span>·</span>P<span>·</span>P</a><nav><a href="#story">Inicio</a><a href="#work">Trabajos</a><a class="nav-contact" href="#contact">Contacto <span>↗</span></a></nav></header>
+<header class="header"><a class="wordmark" href="#top" aria-label="Pablo Perez Petit, inicio">P<span>·</span>P<span>·</span>P</a><nav><a href="#top">Inicio</a><a href="#development">Desarrollo web</a><a href="#work">Motion</a><a class="nav-contact" href="#contact">Contacto <span>↗</span></a></nav></header>
 <main id="top">
 <section class="intro">
-<div class="intro-meta"><span>DISEÑADOR MULTIMEDIA <i></i> BUENOS AIRES, ARGENTINA</span></div>
-<div class="intro-title"><p>Imagen, ritmo<br>y <em>movimiento</em></p><div class="intro-aside"><p>Este portfolio reúne mi trabajo en motion graphics, edición y diseño audiovisual. Cada pieza explora cómo una imagen puede ganar ritmo y convertirse en una historia</p><a href="#story">Ver cómo trabajo <span>↓</span></a></div></div>
+<div class="intro-meta"><span>FRONT-END DEVELOPER JR. / DISEÑADOR MULTIMEDIA <i></i> BUENOS AIRES, ARGENTINA</span></div>
+<div class="intro-title"><p>Código, diseño<br>y <em>movimiento</em></p><div class="intro-aside"><p>Soy Pablo Perez Petit, desarrollador Front-End Jr. y diseñador multimedia. Construyo interfaces web y experiencias interactivas, combinando código, diseño y producción audiovisual.</p><a href="#development">Ver proyectos web <span>↓</span></a></div></div>
 <div class="hero-art" aria-label="Composición de motion design">
 
-<div class="art-word" aria-hidden="true">MOVI<br>MIENTO</div>
+<div class="art-word" aria-hidden="true">CÓDIGO<br>DISEÑO</div>
 <div class="art-shape shape-orange"></div><div class="art-shape shape-cream"></div><div class="art-orbit"></div>
 <div class="art-photo photo-back"><img src="assets/thumb-airmax-v1.jpg" alt="" fetchpriority="high"></div>
 <div class="art-photo photo-front"><img src="assets/thumb-vans.jpg" alt="" fetchpriority="high"></div>
-<div class="art-sticker">IDEAS<br>EN<br>MOVIMIENTO</div>
+<div class="art-sticker">DISEÑO<br>Y<br>MOVIMIENTO</div>
 
 </div>
+</section>
+<section class="development" id="development" aria-labelledby="development-title">
+<div class="dev-heading"><div><h2 id="development-title">Desarrollo <em>web</em></h2><p>Proyectos personales y académicos que combinan interfaces, programación y diseño responsive.</p></div><a class="dev-github" href="https://github.com/pabloperezpetit-coder" target="_blank" rel="noopener noreferrer">Ver GitHub <span aria-hidden="true">↗</span></a></div>
+<div class="dev-grid">
+<article class="dev-card"><header><h3>Portfolio profesional</h3><span>Personal</span></header><p>Desarrollo responsive, navegación interactiva, integración multimedia y publicación con GitHub Pages.</p><ul class="dev-stack" aria-label="Tecnologías"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>GitHub Pages</li></ul><a href="https://github.com/pabloperezpetit-coder/pabloperezpetit-coder.github.io" target="_blank" rel="noopener noreferrer">Ver repositorio <span aria-hidden="true">↗</span></a></article>
+<article class="dev-card"><header><h3>El Grito</h3><span>Académico · colaborativo</span></header><p>Experiencia web interactiva inspirada en la obra de Edvard Munch, desarrollada en equipo con JavaScript y p5.js.</p><ul class="dev-stack" aria-label="Tecnologías"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>p5.js</li></ul><a href="https://pabloperezpetit-coder.github.io/El-piber-o-/" target="_blank" rel="noopener noreferrer">Ver proyecto <span aria-hidden="true">↗</span></a></article>
+<article class="dev-card"><header><h3>Fender</h3><span>Práctica personal</span></header><p>Diseño y maquetación de una landing page responsive como ejercicio de desarrollo frontend.</p><ul class="dev-stack" aria-label="Tecnologías"><li>HTML</li><li>CSS</li><li>Responsive</li></ul><a href="https://pabloperezpetit-coder.github.io/Fender-Responsive-Landing-Page/" target="_blank" rel="noopener noreferrer">Ver proyecto <span aria-hidden="true">↗</span></a></article>
+</div>
+<div class="dev-experience"><h3>Experiencia profesional</h3><div><strong>Programador Jr. · Cabañas Sidharta</strong><p>2025 – Actualidad · Mantenimiento web, resolución de incidencias, control de versiones y programación asistida por IA.</p></div></div>
 </section>
 <section class="story" id="story">
 <div class="story-sticky">
 <div class="story-copy"><h1>Una idea<br>se vuelve<br><em>visible</em></h1><p>Primero una imagen. Después, el ritmo. Al final, una historia que se siente</p><a class="round-link" href="#work">MIRÁ EL TRABAJO <span>↗</span></a></div>
 <div class="assembly" id="assembly" aria-label="Secuencia visual: imagen, movimiento y composición"><div class="assembly-grid"></div><div class="assembly-layer assembly-type"><span>FORMA</span><b>F</b><small>CAPA · TIPOGRAFÍA</small></div><div class="assembly-layer assembly-frame frame-two"><img src="assets/thumb-airmax-v1.jpg" alt=""><span>ENERGÍA</span></div><div class="assembly-layer assembly-frame frame-one"><img src="assets/thumb-sonora.jpg" alt=""><span>TEXTURA</span></div><div class="assembly-object"><div class="object-ring"></div><div class="object-core"></div><span>MOTION<br>STUDY</span></div><div class="assembly-index">PABLO PEREZ PETIT</div><div class="assembly-meter"><span id="assembly-fill"></span></div></div>
 </div></section>
-<section class="work" id="work"><div class="section-head"><div><h2>Trabajo<br><em>en movimiento</em></h2></div><p>Seis proyectos de motion, edición y comunicación visual. Incluye trabajos para clientes y estudios personales</p></div>
+<section class="work" id="work"><div class="section-head"><div><h2>Motion<br><em>y audiovisual</em></h2></div><p>Seis proyectos de motion, edición y comunicación visual. Incluye trabajos para clientes y estudios personales</p></div>
 <div class="work-grid">
 <button class="work-card work-wide" data-project="airmax-v1"><span class="card-image"><img src="assets/thumb-airmax-v1.jpg" alt="Vista de proyecto Air Max" loading="lazy"><i>↗</i></span><span class="card-foot"><span><b>Air Max</b><small>Animación de producto · Estudio guiado</small></span><small>ANIMACIÓN</small></span></button>
 <button class="work-card work-offset" data-project="mojito"><span class="card-image"><img src="assets/thumb-mojito.jpg" alt="Contenido audiovisual para Hardrockexpert" loading="lazy"><i>↗</i></span><span class="card-foot"><span><b>Hardrockexpert</b><small>Contenido audiovisual · Cliente</small></span><small>CONTENIDO</small></span></button>
@@ -40,13 +75,13 @@
 <button class="work-card" data-project="reel"><span class="card-image"><img src="assets/thumb-reel.jpg" alt="Estudio de motion graphics para Amazon" loading="lazy"><i>↗</i></span><span class="card-foot"><span><b>Amazon</b><small>Motion graphics · Estudio guiado</small></span><small>MOTION</small></span></button>
 <button class="work-card" data-project="einstein"><span class="card-image"><img src="assets/thumb-einstein.jpg" alt="Estudio documental sobre Albert Einstein" loading="lazy"><i>↗</i></span><span class="card-foot"><span><b>Einstein</b><small>Edición documental · Estudio guiado</small></span><small>DOCUMENTAL</small></span></button>
 </div><p class="work-note">Las piezas marcadas como estudio guiado se hicieron siguiendo tutoriales para practicar técnicas de edición y motion. No son campañas oficiales ni encargos de las marcas</p></section>
-<section class="about" id="about"><div class="about-top"></div><div class="about-content"><h2>Diseño con<br><em>intención</em></h2><div><p>Soy Pablo, diseñador multimedia y editor audiovisual. Me gusta encontrar el punto donde una imagen, una idea y un movimiento empiezan a contar lo mismo</p><p>Trabajo en motion graphics, edición y comunicación visual. Actualmente estudio Diseño Multimedial en Escuela Da Vinci y exploro desarrollo frontend para construir las experiencias que diseño</p></div><figure class="about-portrait"><img src="imagenes/foto-pablo.jpg" alt="Retrato de Pablo Perez Petit" loading="lazy"></figure></div></section>
+<section class="about" id="about"><div class="about-top"></div><div class="about-content"><h2>Diseño con<br><em>intención</em></h2><div><p>Soy Pablo, desarrollador Front-End Jr. y estudiante avanzado de Diseño Multimedial en Escuela Da Vinci. Tengo un año y medio de experiencia laboral en mantenimiento web, resolución de errores y buenas prácticas de desarrollo.</p><p>Trabajo con HTML, CSS, JavaScript, TypeScript, Bootstrap, WordPress y Git/GitHub. También cuento con experiencia en UX/UI, edición y motion graphics, y utilizo herramientas de IA como Codex para asistir en el análisis y la depuración de código.</p></div><figure class="about-portrait"><img src="imagenes/foto-pablo.jpg" alt="Retrato de Pablo Perez Petit" loading="lazy"></figure></div></section>
 <section class="contact" id="contact"><h2>¿Trabajamos<br><em>juntos?</em></h2><p class="contact-lead">Escribime acá y contame qué tenés en mente</p><form class="contact-form" id="contact-form"><label>Tu nombre<input name="nombre" autocomplete="name" required maxlength="100" placeholder="Cómo te llamás"></label><label>Tu email<input name="email" type="email" autocomplete="email" required maxlength="254" placeholder="nombre@correo.com"></label><label class="message-field">Sobre tu proyecto<textarea name="mensaje" rows="4" required maxlength="1500" placeholder="Contame brevemente qué estás imaginando..."></textarea></label><div class="form-submit"><button type="submit" class="contact-cta">ENVIAR MENSAJE <span>↗</span></button><span id="form-status" role="status">Se abrirá un borrador en tu app de correo</span></div></form><div class="social-links" aria-label="Redes sociales">
 <a href="https://www.instagram.com/pabloperezpetit/" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.8" r="1" class="icon-fill"/></svg><span>Instagram</span><b>@pabloperezpetit</b><i>↗</i></a>
 <a href="https://www.linkedin.com/in/pabloperezpetit" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.5a2 2 0 1 0 0 4 2 2 0 0 0 0-4ZM3.2 9h3.6v12H3.2zM9 9h3.4v1.7h.1A3.8 3.8 0 0 1 16 8.8c3.7 0 4.4 2.4 4.4 5.5V21h-3.6v-5.9c0-1.4 0-3.2-2-3.2s-2.3 1.5-2.3 3.1V21H9z"/></svg><span>LinkedIn</span><b>Conectemos</b><i>↗</i></a>
 <a href="https://github.com/pabloperezpetit-coder" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .9a11.1 11.1 0 0 0-3.5 21.6c.6.1.8-.3.8-.6v-2.1c-3.2.7-3.9-1.4-3.9-1.4-.5-1.3-1.3-1.6-1.3-1.6-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1.1 1.8 2.8 1.3 3.4 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.8 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.9 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.5-2.7 5.5-5.3 5.8.4.3.8 1 .8 2v3c0 .3.2.7.8.6A11.1 11.1 0 0 0 12 .9Z"/></svg><span>GitHub</span><b>Ver proyectos</b><i>↗</i></a>
 <a href="https://wa.me/5491158051505" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3.5a12.2 12.2 0 0 0-10.4 18.6L4 28l6.1-1.6A12.3 12.3 0 1 0 16 3.5Zm0 2.5a9.7 9.7 0 0 1 0 19.4 9.6 9.6 0 0 1-4.7-1.2l-.7-.4-3.2.9.9-3.1-.4-.7A9.7 9.7 0 0 1 16 6Zm-4 4c-.3 0-.7.1-1 .5-.4.4-1.3 1.3-1.3 3.1s1.3 3.6 1.5 3.8c.2.3 2.5 4 6.1 5.4 3 .1 3.7.1 4.3-.7.5-.7.5-1.4.4-1.6-.1-.2-.3-.3-.7-.5l-2.1-1c-.3-.1-.5-.2-.7.2l-1 1.2c-.2.2-.4.3-.7.1a8.8 8.8 0 0 1-2.6-1.6 9.6 9.6 0 0 1-1.8-2.3c-.2-.3 0-.5.2-.7l.5-.6c.2-.2.2-.4.3-.6l-.1-.5-.9-2.2c-.2-.6-.5-.6-.8-.6Z"/></svg><span>WhatsApp</span><b>+54 9 11 5805 1505</b><i>↗</i></a>
 </div><div class="contact-bottom"><a href="mailto:pablo.perezpetit@gmail.com">PABLO.PEREZPETIT@GMAIL.COM</a><span>BUENOS AIRES · ARGENTINA</span></div></section>
-</main><footer><a class="wordmark" href="#top" aria-label="Pablo Perez Petit, volver al inicio">P<span>·</span>P<span>·</span>P</a><div class="footer-note"><span>DISEÑO MULTIMEDIA</span><span>BUENOS AIRES · ARGENTINA</span></div><a class="footer-contact" href="mailto:pablo.perezpetit@gmail.com">CONTACTO ↗</a><a class="back-to-top" href="#top" aria-label="Volver arriba">↑</a></footer>
+</main><footer><a class="wordmark" href="#top" aria-label="Pablo Perez Petit, volver al inicio">P<span>·</span>P<span>·</span>P</a><div class="footer-note"><span>FRONT-END &amp; DISEÑO MULTIMEDIA</span><span>BUENOS AIRES · ARGENTINA</span></div><a class="footer-contact" href="mailto:pablo.perezpetit@gmail.com">CONTACTO ↗</a><a class="back-to-top" href="#top" aria-label="Volver arriba">↑</a></footer>
 <dialog id="project-dialog"><button class="dialog-close" aria-label="Cerrar">×</button><video id="project-video" controls playsinline preload="metadata"></video><div class="dialog-caption"><span id="dialog-title"></span><span>PPP · MOTION / 2026</span></div><p id="dialog-description"></p></dialog>
 </body></html>
