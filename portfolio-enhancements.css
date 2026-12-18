@@ -15,3 +15,9 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid #e8
 @media(max-width:360px){.header>nav{gap:6px}.header>nav a{font-size:9px}.header .lang-link{padding:4px 5px}}
 @media(prefers-reduced-motion:reduce){.story{height:auto;min-height:0}.story-sticky{position:relative;top:auto;height:auto;min-height:0}}
 .progress span,.assembly-meter span{width:100%;transform-origin:left center;transform:scaleX(0)}
+
+/* Portrait: keep the actual image proportions rather than the intrinsic height attribute. */
+.about-content{grid-template-columns:minmax(0,1fr) minmax(250px,.9fr)}
+.about-portrait{width:min(100%,420px);max-width:420px;justify-self:center;align-self:center}
+.about-portrait img{display:block;width:100%;height:auto;aspect-ratio:auto;object-fit:contain;object-position:center}
+@media(max-width:760px){.about-content{grid-template-columns:minmax(0,1fr);gap:22px}.about-content h2,.about-content>div,.about-portrait{grid-column:1}.about-content h2{grid-row:1}.about-content>div{grid-row:2}.about-portrait{grid-row:3;width:min(100%,360px);max-width:360px;margin:0 auto}}
