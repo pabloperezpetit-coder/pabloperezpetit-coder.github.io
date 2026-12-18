@@ -33,6 +33,14 @@
 @media(max-width:900px){.dev-grid{grid-template-columns:1fr 1fr}.dev-card:last-child{grid-column:1/-1}}
 @media(max-width:600px){.development{padding:65px 6vw}.dev-heading{align-items:flex-start;flex-direction:column;gap:16px}.dev-grid{grid-template-columns:1fr}.dev-card:last-child{grid-column:auto}.dev-card{padding:20px}.dev-experience{grid-template-columns:1fr;gap:10px}.header>nav{gap:10px}.header>nav a{font-size:10px}.nav-contact span{display:none}}
 @media(max-width:360px){.header>nav{gap:7px}.header>nav a{font-size:9px}.nav-contact{padding:7px 9px}}
+
+.cv-downloads{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.intro-aside .cv-download{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:44px;padding:11px 17px;border:1px solid #ffffff55;border-radius:99px;background:#17131f;color:#f0eaf5;font-size:13px;line-height:1.25;font-weight:700;text-decoration:none;transition:background .2s,border-color .2s,transform .2s}
+.intro-aside .cv-download span{margin:0;color:inherit;font-size:17px;line-height:1}
+.intro-aside .cv-download-primary{background:linear-gradient(120deg,#6241dc,#9a48b8);border-color:#ad88f5;color:#fff}
+.intro-aside .cv-download:hover{background:#352347;border-color:#e89bfa;transform:translateY(-2px);color:#fff}
+.intro-aside .cv-download:focus-visible{outline:2px solid #e89bfa;outline-offset:3px}
+@media(max-width:480px){.cv-downloads{flex-direction:column;align-items:stretch}.intro-aside .cv-download{justify-content:flex-start;width:100%;box-sizing:border-box}}
 </style>
 </head>
 <body>
@@ -41,7 +49,7 @@
 <main id="top">
 <section class="intro">
 <div class="intro-meta"><span>FRONT-END DEVELOPER JR. / DISEÑADOR MULTIMEDIA <i></i> BUENOS AIRES, ARGENTINA</span></div>
-<div class="intro-title"><p>Código, diseño<br>y <em>movimiento</em></p><div class="intro-aside"><p>Soy Pablo Perez Petit, desarrollador Front-End Jr. y diseñador multimedia. Construyo interfaces web y experiencias interactivas, combinando código, diseño y producción audiovisual.</p><a href="#development">Ver proyectos web <span>↓</span></a></div></div>
+<div class="intro-title"><p>Código, diseño<br>y <em>movimiento</em></p><div class="intro-aside"><p>Soy Pablo Perez Petit, desarrollador Front-End Jr. y diseñador multimedia. Construyo interfaces web y experiencias interactivas, combinando código, diseño y producción audiovisual.</p><a href="#development">Ver proyectos web <span>↓</span></a><div class="cv-downloads" aria-label="Descargar currículum"><a class="cv-download cv-download-primary" href="assets/Pablo_Perez_Petit_CV_ATS.pdf" download><span aria-hidden="true">↓</span> CV Front-End (ATS)</a><a class="cv-download" href="assets/Pablo_Perez_Petit_CV_Diseno.pdf" download><span aria-hidden="true">↓</span> CV Diseñador Multimedia</a></div></div></div>
 <div class="hero-art" aria-label="Composición de motion design">
 
 <div class="art-word" aria-hidden="true">CÓDIGO<br>DISEÑO</div>
