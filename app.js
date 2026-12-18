@@ -1,11 +1,13 @@
 "use strict";
+const isEnglish = document.documentElement.lang === "en";
+const tr=(es,en)=>isEnglish?en:es;
 const projects={
- "airmax-v1":{title:"Air Max — Animación",video:"videos/Airmax v1.mp4",desc:"Estudio de animación de producto realizado siguiendo un tutorial guiado. Práctica de aprendizaje, no campaña oficial ni encargo de la marca."},
- "mojito":{title:"Hardrockexpert — Mojito",video:"videos/Mojito v3.mp4",desc:"Pieza audiovisual y contenido publicitario para Hardrockexpert Cocktails."},
- "vans":{title:"Vans — Comercial",video:"videos/Vans terminado.mp4",desc:"Estudio guiado de edición y montaje audiovisual con estética comercial."},
- "compromiso":{title:"MasHumanos — Compromiso",video:"videos/Compromiso comp.mp4",desc:"Edición y diseño visual para comunicación interna de MasHumanos."},
- "reel":{title:"Amazon — Motion",video:"videos/amazon-video.mp4",desc:"Estudio guiado de motion graphics en After Effects."},
- "einstein":{title:"Einstein — Documental",video:"videos/Documental Einstein final.mp4",desc:"Estudio de edición y narrativa documental sobre Albert Einstein."}
+ "airmax-v1":{title:tr("Air Max — Animación","Air Max — Animation"),video:"/videos/Airmax v1.mp4",desc:tr("Estudio de animación de producto realizado siguiendo un tutorial guiado. Práctica de aprendizaje, no campaña oficial ni encargo de la marca.","Product animation study made following a guided tutorial. Learning practice, not an official campaign or brand commission.")},
+ "mojito":{title:"Hardrockexpert — Mojito",video:"/videos/Mojito v3.mp4",desc:tr("Pieza audiovisual y contenido publicitario para Hardrockexpert Cocktails.","Audiovisual piece and advertising content for Hardrockexpert Cocktails.")},
+ "vans":{title:tr("Vans — Comercial","Vans — Commercial"),video:"/videos/Vans terminado.mp4",desc:tr("Estudio guiado de edición y montaje audiovisual con estética comercial.","Guided editing and montage study with a commercial aesthetic.")},
+ "compromiso":{title:tr("MasHumanos — Compromiso","MasHumanos — Commitment"),video:"/videos/Compromiso comp.mp4",desc:tr("Edición y diseño visual para comunicación interna de MasHumanos.","Editing and visual design for MasHumanos internal communications.")},
+ "reel":{title:"Amazon — Motion",video:"/videos/amazon-video.mp4",desc:tr("Estudio guiado de motion graphics en After Effects.","Guided motion graphics study in After Effects.")},
+ "einstein":{title:tr("Einstein — Documental","Einstein — Documentary"),video:"/videos/Documental Einstein final.mp4",desc:tr("Estudio de edición y narrativa documental sobre Albert Einstein.","Editing and documentary storytelling study about Albert Einstein.")}
 };
 const $=s=>document.querySelector(s);
 const pageProgress=$("#page-progress"), story=$("#story"), assembly=$("#assembly");
@@ -27,6 +29,7 @@ function updateScroll(){
  const max=document.documentElement.scrollHeight-innerHeight;
  if(pageProgress)pageProgress.style.width=(max>0?scrollY/max*100:0)+"%";
  if(story&&assembly){
+  if(matchMedia("(prefers-reduced-motion: reduce), (max-width: 600px)").matches){targetStory=1; if(!storyTick)storyTick=requestAnimationFrame(animateStory);pending=false;return;}
   const r=story.getBoundingClientRect(),distance=Math.max(1,story.offsetHeight-innerHeight);
   targetStory=Math.max(0,Math.min(1,-r.top/distance));
   if(!storyTick)storyTick=requestAnimationFrame(animateStory);
@@ -56,9 +59,9 @@ if(contactForm)contactForm.addEventListener("submit",event=>{
  event.preventDefault();
  if(!contactForm.reportValidity())return;
  const data=new FormData(contactForm);
- const subject=encodeURIComponent("Hablemos de un proyecto — "+data.get("nombre"));
- const body=encodeURIComponent("Nombre: "+data.get("nombre")+"\nEmail: "+data.get("email")+"\n\nProyecto:\n"+data.get("mensaje"));
- $("#form-status").textContent="Abriendo un borrador para que puedas revisarlo y enviarlo.";
+ const subject=encodeURIComponent(tr("Hablemos de un proyecto — ","Let’s talk about a project — ")+data.get("nombre"));
+ const body=encodeURIComponent(tr("Nombre: ","Name: ")+data.get("nombre")+"\nEmail: "+data.get("email")+tr("\n\nProyecto:\n","\n\nProject:\n")+data.get("mensaje"));
+ $("#form-status").textContent=tr("Abriendo un borrador para que puedas revisarlo y enviarlo.","Opening an email draft for you to review and send.");
  window.location.href="mailto:pablo.perezpetit@gmail.com?subject="+subject+"&body="+body;
 });
 

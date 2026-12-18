@@ -1,0 +1,11 @@
+import {test} from "node:test";
+import assert from "node:assert/strict";
+import {validate} from "./app.js";
+const d={guest:"Demo",cabin:"Lago",start:"2027-01-10",end:"2027-01-12",status:"Confirmada"};
+test("valid booking",()=>assert.equal(validate(d,[]),""));
+test("invalid dates",()=>assert.notEqual(validate({...d,end:d.start},[]),""));
+test("overlap",()=>assert.notEqual(validate(d,[{...d,id:"1"}]),""));
+test("edit same record",()=>assert.equal(validate(d,[{...d,id:"1"}],"1"),""));
+test("adjacent dates",()=>assert.equal(validate({...d,start:"2027-01-12",end:"2027-01-13"},[{...d,id:"1"}]),""));
+test("cancelled booking",()=>assert.equal(validate(d,[{...d,id:"1",status:"Cancelada"}]),""));
+test("missing guest",()=>assert.notEqual(validate({...d,guest:"  "},[]),""));
