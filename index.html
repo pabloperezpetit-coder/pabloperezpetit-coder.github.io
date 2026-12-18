@@ -41,6 +41,24 @@
 .intro-aside .cv-download:hover{background:#352347;border-color:#e89bfa;transform:translateY(-2px);color:#fff}
 .intro-aside .cv-download:focus-visible{outline:2px solid #e89bfa;outline-offset:3px}
 @media(max-width:480px){.cv-downloads{flex-direction:column;align-items:stretch}.intro-aside .cv-download{justify-content:flex-start;width:100%;box-sizing:border-box}}
+
+/* Miniaturas de los proyectos de desarrollo */
+.dev-thumb{position:relative;aspect-ratio:16/10;width:100%;overflow:hidden;isolation:isolate;border-radius:12px;border:1px solid #ffffff22;background:#17131f;margin:0 0 20px}
+.dev-thumb>img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .35s ease}
+.dev-card:hover .dev-thumb>img:first-child{transform:scale(1.045)}
+.dev-thumb-grito>img{object-position:50% 37%}
+.dev-thumb-fender>img{object-position:50% 50%}
+.dev-thumb-portfolio{background:linear-gradient(135deg,#1b152f,#17121f 60%,#412048)}
+.dev-thumb-portfolio>img:first-child{position:absolute;width:73%;height:86%;top:7%;right:0;border-radius:8px;opacity:.78;object-position:center}
+.dev-thumb-portfolio::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#13101ee8 7%,#13101e50 55%,transparent 100%);z-index:1}
+.dev-thumb-portfolio>span{z-index:3;position:absolute;left:8%;top:18%;color:#fff;font-size:clamp(17px,2.4vw,32px);font-weight:800;line-height:1;letter-spacing:-.06em}
+.dev-thumb-portfolio>span em{font-style:normal;color:#e89bfa}
+.dev-thumb-portfolio>.dev-thumb-inset{position:absolute;z-index:2;right:6%;bottom:7%;width:34%;height:36%;border:1px solid #ffffff55;border-radius:7px;object-fit:cover;transform:rotate(-5deg)}
+.dev-experience-content{display:grid;grid-template-columns:minmax(130px,230px) minmax(0,1fr);align-items:center;gap:22px}
+.dev-thumb-sidharta{margin:0;aspect-ratio:16/10}
+@media(max-width:850px){.dev-experience-content{grid-template-columns:minmax(125px,175px) minmax(0,1fr);gap:15px}}
+@media(max-width:600px){.dev-experience-content{grid-template-columns:1fr;gap:15px}.dev-thumb-sidharta{max-width:100%;aspect-ratio:16/9}.dev-thumb-portfolio>span{font-size:clamp(24px,7vw,36px)}}
+@media(prefers-reduced-motion:reduce){.dev-thumb>img{transition:none}.dev-card:hover .dev-thumb>img:first-child{transform:none}}
 </style>
 </head>
 <body>
@@ -63,11 +81,11 @@
 <section class="development" id="development" aria-labelledby="development-title">
 <div class="dev-heading"><div><h2 id="development-title">Desarrollo <em>web</em></h2><p>Proyectos personales y académicos que combinan interfaces, programación y diseño responsive.</p></div><a class="dev-github" href="https://github.com/pabloperezpetit-coder" target="_blank" rel="noopener noreferrer">Ver GitHub <span aria-hidden="true">↗</span></a></div>
 <div class="dev-grid">
-<article class="dev-card"><header><h3>Portfolio profesional</h3><span>Personal</span></header><p>Desarrollo responsive, navegación interactiva, integración multimedia y publicación con GitHub Pages.</p><ul class="dev-stack" aria-label="Tecnologías"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>GitHub Pages</li></ul><a href="https://github.com/pabloperezpetit-coder/pabloperezpetit-coder.github.io" target="_blank" rel="noopener noreferrer">Ver repositorio <span aria-hidden="true">↗</span></a></article>
-<article class="dev-card"><header><h3>El Grito</h3><span>Académico · colaborativo</span></header><p>Experiencia web interactiva inspirada en la obra de Edvard Munch, desarrollada en equipo con JavaScript y p5.js.</p><ul class="dev-stack" aria-label="Tecnologías"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>p5.js</li></ul><a href="https://pabloperezpetit-coder.github.io/El-piber-o-/" target="_blank" rel="noopener noreferrer">Ver proyecto <span aria-hidden="true">↗</span></a></article>
-<article class="dev-card"><header><h3>Fender</h3><span>Práctica personal</span></header><p>Diseño y maquetación de una landing page responsive como ejercicio de desarrollo frontend.</p><ul class="dev-stack" aria-label="Tecnologías"><li>HTML</li><li>CSS</li><li>Responsive</li></ul><a href="https://pabloperezpetit-coder.github.io/Fender-Responsive-Landing-Page/" target="_blank" rel="noopener noreferrer">Ver proyecto <span aria-hidden="true">↗</span></a></article>
+<article class="dev-card"><div class="dev-thumb dev-thumb-portfolio" role="img" aria-label="Composición visual del portfolio de Pablo Perez Petit"><img src="assets/thumb-airmax-v1.jpg" alt="" loading="lazy" decoding="async"><span aria-hidden="true">Código,<br>diseño y<br><em>movimiento.</em></span><img class="dev-thumb-inset" src="assets/thumb-vans.jpg" alt="" loading="lazy" decoding="async"></div><header><h3>Portfolio profesional</h3><span>Personal</span></header><p>Desarrollo responsive, navegación interactiva, integración multimedia y publicación con GitHub Pages.</p><ul class="dev-stack" aria-label="Tecnologías"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>GitHub Pages</li></ul><a href="https://github.com/pabloperezpetit-coder/pabloperezpetit-coder.github.io" target="_blank" rel="noopener noreferrer">Ver repositorio <span aria-hidden="true">↗</span></a></article>
+<article class="dev-card"><div class="dev-thumb dev-thumb-grito"><img src="/El-piber-o-/grito.jpg" alt="El Grito de Edvard Munch, imagen original de la portada del proyecto" loading="lazy" decoding="async"></div><header><h3>El Grito</h3><span>Académico · colaborativo</span></header><p>Experiencia web interactiva inspirada en la obra de Edvard Munch, desarrollada en equipo con JavaScript y p5.js.</p><ul class="dev-stack" aria-label="Tecnologías"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>p5.js</li></ul><a href="https://pabloperezpetit-coder.github.io/El-piber-o-/" target="_blank" rel="noopener noreferrer">Ver proyecto <span aria-hidden="true">↗</span></a></article>
+<article class="dev-card"><div class="dev-thumb dev-thumb-fender"><img src="/Fender-Responsive-Landing-Page/Imagenes/Fender%20strato.webp" alt="Guitarra Fender Stratocaster, imagen de la landing page" loading="lazy" decoding="async"></div><header><h3>Fender</h3><span>Práctica personal</span></header><p>Diseño y maquetación de una landing page responsive como ejercicio de desarrollo frontend.</p><ul class="dev-stack" aria-label="Tecnologías"><li>HTML</li><li>CSS</li><li>Responsive</li></ul><a href="https://pabloperezpetit-coder.github.io/Fender-Responsive-Landing-Page/" target="_blank" rel="noopener noreferrer">Ver proyecto <span aria-hidden="true">↗</span></a></article>
 </div>
-<div class="dev-experience"><h3>Experiencia profesional</h3><div><strong>Programador Jr. · Cabañas Sidharta</strong><p>2025 – Actualidad · Mantenimiento web, resolución de incidencias, control de versiones y programación asistida por IA.</p></div></div>
+<div class="dev-experience"><h3>Experiencia profesional</h3><div class="dev-experience-content"><figure class="dev-thumb dev-thumb-sidharta"><img src="https://q-xx.bstatic.com/xdata/images/hotel/max500/502748840.jpg?a=2195102&amp;k=8775e43f00eedfed2b63f782a5f8904ffc99e3afee1cee70d6b3ed77e2e5e510&amp;o=" alt="Foto del alojamiento Cabañas Sidharta en Tigre" loading="lazy" decoding="async" referrerpolicy="no-referrer"></figure><div><strong>Programador Jr. · Cabañas Sidharta</strong><p>2025 – Actualidad · Mantenimiento web, resolución de incidencias, control de versiones y programación asistida por IA.</p></div></div></div>
 </section>
 <section class="story" id="story">
 <div class="story-sticky">
